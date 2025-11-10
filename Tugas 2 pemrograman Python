@@ -1,0 +1,169 @@
+# ARRAY 
+
+mahasiswa_list = ["Analaili", "yemima", "dewi", "saleha", "rahma"]
+
+print("Daftar Nama Mahasiswa:", mahasiswa_list)
+
+# Mengakses 
+print("Mahasiswa pertama:", mahasiswa_list[0])
+
+# Menambah 
+mahasiswa_list.append("nawir")
+print("Setelah menambah nawir:", mahasiswa_list)
+
+# Menghapus 
+mahasiswa_list.remove("saleha")
+print("Setelah menghapus saleha:", mahasiswa_list)
+
+# DICTIONARY 
+
+mahasiswa = {
+    "nama": "Aisyah",
+    "nim": "D0425012",
+    "jurusan": "Sistem Informasi",
+    "kelas": "Sisfo A",
+    "angkatan": 2025,
+    "alamat": "Balanipa, Sulawesi Barat",
+
+    "nilai": {
+        "algoritma_pemrograman": 95,
+        "struktur_data": 85,
+        "basis_data": 90,
+        "pemrograman_python": 94
+    },
+
+    "mata_kuliah_diambil": [# ARRAY 
+
+mahasiswa_list = ["Ardan", "mute", "hijriah", "atilla", "cia"]
+
+print("Daftar Nama Mahasiswa:", mahasiswa_list)
+
+# Mengakses 
+print("Mahasiswa pertama:", mahasiswa_list[0])
+
+# Menambah 
+mahasiswa_list.append("miskul")
+print("Setelah menambah miskul:", mahasiswa_list)
+
+# Menghapus 
+mahasiswa_list.remove("atilla")
+print("Setelah menghapus atilla:", mahasiswa_list)
+
+# DICTIONARY 
+
+mahasiswa = {
+    "nama": "St Rahma",
+    "nim": "D0425328",
+    "jurusan": "Sistem Informasi",
+    "kelas": "Sisfo A",
+    "angkatan": 2025,
+    "alamat": "Paku, Sulawesi Barat",
+
+    "nilai": {
+        "algoritma_pemrograman": 90,
+        "struktur_data": 80,
+        "basis_data": 98,
+        "pemrograman_python": 93
+    },
+
+    "mata_kuliah_diambil": [
+        "Algoritma Pemrograman",
+        "Basis Data",
+        "Pemrograman Python",
+        "Kalkulus Informatika"
+    ]
+}
+
+# Menampilkan data
+print("\nData Mahasiswa:", mahasiswa)
+
+# Mengakses data
+print("Nama:", mahasiswa["nama"])
+print("Kelas:", mahasiswa["kelas"])
+print("Nilai Python:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Update nilai
+mahasiswa["nilai"]["pemrograman_python"] = 99
+print("Nilai Python Setelah Update:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Menambah data baru
+mahasiswa["status"] = "Aktif"
+print("Setelah menambah status:", mahasiswa)# ARRAY 
+
+mahasiswa_list = ["Ardan", "mute", "hijriah", "atilla", "cia"]
+
+print("Daftar Nama Mahasiswa:", mahasiswa_list)
+
+# Mengakses 
+print("Mahasiswa pertama:", mahasiswa_list[0])
+
+# Menambah 
+mahasiswa_list.append("miskul")
+print("Setelah menambah miskul:", mahasiswa_list)
+
+# Menghapus 
+mahasiswa_list.remove("atilla")
+print("Setelah menghapus atilla:", mahasiswa_list)
+
+# DICTIONARY 
+
+mahasiswa = {
+    "nama": "St Rahma",
+    "nim": "D0425328",
+    "jurusan": "Sistem Informasi",
+    "kelas": "Sisfo A",
+    "angkatan": 2025,
+    "alamat": "Paku, Sulawesi Barat",
+
+    "nilai": {
+        "algoritma_pemrograman": 90,
+        "struktur_data": 80,
+        "basis_data": 98,
+        "pemrograman_python": 93
+    },
+
+    "mata_kuliah_diambil": [
+        "Algoritma Pemrograman",
+        "Basis Data",
+        "Pemrograman Python",
+        "Kalkulus Informatika"
+    ]
+}
+
+# Menampilkan data
+print("\nData Mahasiswa:", mahasiswa)
+
+# Mengakses data
+print("Nama:", mahasiswa["nama"])
+print("Kelas:", mahasiswa["kelas"])
+print("Nilai Python:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Update nilai
+mahasiswa["nilai"]["pemrograman_python"] = 99
+print("Nilai Python Setelah Update:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Menambah data baru
+mahasiswa["status"] = "Aktif"
+print("Setelah menambah status:", mahasiswa)
+        "Algoritma Pemrograman",
+        "Basis Data",
+        "Pemrograman Python",
+        "Kalkulus Informatika"
+    ]
+}
+
+# Menampilkan data
+print("\nData Mahasiswa:", mahasiswa)
+
+# Mengakses data
+print("Nama:", mahasiswa["nama"])
+print("Kelas:", mahasiswa["kelas"])
+print("Nilai Python:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Update nilai
+mahasiswa["nilai"]["pemrograman_python"] = 99
+print("Nilai Python Setelah Update:", mahasiswa["nilai"]["pemrograman_python"])
+
+# Menambah data baru
+mahasiswa["status"] = "Aktif"
+print("Setelah menambah status:", mahasiswa)
